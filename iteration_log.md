@@ -7,7 +7,7 @@ End-to-end project analyzing the Drake vs Kendrick beef from both macro and micr
 
 ## Iteration 1: Basic Setup and Environment Configuration
 
-### Date: [Current Date]
+
 ### Goal: Set up basic project structure and Python environment for lyrics collection
 
 ### What We Did:
@@ -62,7 +62,7 @@ End-to-end project analyzing the Drake vs Kendrick beef from both macro and micr
 
 ## Iteration 2: Genius API Setup and Data Collection
 
-### Date: [Current Date]
+
 ### Goal: Set up Genius API and collect lyrics from both artists
 
 ### What We Did:
@@ -132,7 +132,7 @@ End-to-end project analyzing the Drake vs Kendrick beef from both macro and micr
 
 ## Iteration 3: Lyrics Cleaning and Preprocessing
 
-### Date: [Current Date]
+
 ### Goal: Clean and preprocess lyrics data for analysis
 
 ### Lyrics Cleaning and Preprocessing Rules:
