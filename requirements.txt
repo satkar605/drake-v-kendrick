@@ -1,0 +1,6 @@
+lyricsgenius
+pandas
+requests
+python-dotenv
+tqdm
+nltk 
